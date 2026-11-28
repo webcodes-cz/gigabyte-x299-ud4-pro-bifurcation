@@ -4,6 +4,7 @@ A passive two-drive NVMe adapter works in the bottom **PCIEX8** slot as two inde
 
 **Firmware scope.** Reverse engineering used Gigabyte's official **F10d** image. The physical trial and its immediate baseline both reported **F7** in SMBIOS and the Linux kernel log. The setting persisted on the trial board after a full power cycle. This is an F7-reported hardware result. F10d behavior is supported by offline analysis and still needs a physical trial. The cause of the earlier change in the reported BIOS version is unknown.
 
+- [Ready-to-extract service USB and quick start](service-usb/README.md)
 - [Measured topology, NVMe links and evidence limits](evidence/README.md)
 - [Intel IIO, IOU2 and the F10d analysis](docs/firmware-analysis.md)
 - [Rollback, CLR_CMOS and DualBIOS](docs/recovery.md)
@@ -26,6 +27,8 @@ python3 tools/pcie_nvme.py --include-serial > "$CAPTURE/before-nvme.json"
 ~~~
 
 ## 2. Prepare an x86-64 UEFI service USB
+
+For a prepared ZIP and short operating instructions, use the [service USB folder](service-usb/README.md). The following steps show the manual preparation from upstream binaries.
 
 Using the disk utility on a service computer, select a dedicated empty USB drive. Verify the model, removable transport and capacity. Create a partition table and one FAT32 partition if the drive does not already have one. Formatting erases the selected partition. Label it X299UEFI and mount it. For a Linux terminal, lsblk -o NAME,PATH,TRAN,SIZE,MODEL,FSTYPE,MOUNTPOINTS identifies the device and its mounted partition.
 
@@ -169,7 +172,7 @@ Compare BEFORE-A.DMP and ROLLBACK.DMP with verify_backup.py and no --expect opti
 
 Both project helpers are adaptations of the available service-tool sources. They use only the Python 3.9+ standard library and require no build or package installation. Run them with python3 as shown above. A clean checkout can verify syntax with python3 -m py_compile tools/verify_backup.py tools/pcie_nvme.py. The inventory helper omits serial numbers by default. The variable verifier never writes firmware or emits a complete payload.
 
-The upstream setup_var.efi application is available under MIT or Apache-2.0. To build its pinned source for x86-64 using a Rust toolchain that supports edition 2024, clone the 0.3.1 tag and use the upstream target. The compiled file is target/x86_64-unknown-uefi/release/setup_var.efi. The release hash above identifies the release binary and can differ from a local build. EDK II Shell retains the licenses in its upstream source and distribution package. This repository carries no third-party executable or firmware image. [setup_var.efi build and licenses](https://github.com/datasone/setup_var.efi/tree/0.3.1) · [EDK II license](https://github.com/tianocore/edk2/blob/edk2-stable202608/License.txt)
+The upstream setup_var.efi application is available under MIT or Apache-2.0. To build its pinned source for x86-64 using a Rust toolchain that supports edition 2024, clone the 0.3.1 tag and use the upstream target. The compiled file is target/x86_64-unknown-uefi/release/setup_var.efi. The release hash above identifies the release binary and can differ from a local build. The separately downloadable service USB ZIP contains the original EFI utilities and their licenses. The Git checkout contains the builder and instructions. [setup_var.efi build and licenses](https://github.com/datasone/setup_var.efi/tree/0.3.1) · [EDK II license](https://github.com/tianocore/edk2/blob/edk2-stable202608/License.txt)
 
 ~~~sh
 git clone --branch 0.3.1 --depth 1 https://github.com/datasone/setup_var.efi.git
