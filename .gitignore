@@ -1,0 +1,15 @@
+# Local experiment data and external binaries
+*.dmp
+*.DMP
+*.efi
+*.EFI
+*.bin
+*.fd
+*.rom
+*.zip
+*.log
+IOU2/
+private/
+__pycache__/
+/before-nvme.json
+/after-nvme.json

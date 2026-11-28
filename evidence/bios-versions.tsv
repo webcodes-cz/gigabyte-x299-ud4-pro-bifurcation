@@ -1,0 +1,5 @@
+snapshot	smbios_version	bios_release_date
+after	F7	03/24/2021
+before	F7	03/24/2021
+older-boot-1	F10d	07/30/2024
+older-boot-2	F10d	07/30/2024

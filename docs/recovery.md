@@ -1,0 +1,27 @@
+# Recovery and remaining risk
+
+An invalid or unsupported PCIe training policy can prevent POST. A genuine single-byte payload change still invokes UEFI SetVariable to rewrite the stored variable. Before a trial, arrange local console access and a recovery path, capture the visible setup configuration, and keep verified variable backups off the board. Preserve boot mode and order, storage controller mode, display selection, PCIe speed and bifurcation, Secure Boot and Above 4G Decoding settings.
+
+## POST and the UEFI Shell still work
+
+Use the original, verified value and variable metadata to perform the one-byte rollback in the [README](../README.md#5-roll-back-if-needed). The trial's original value was 0xFF. Compare the exported result against the original record, then repeat the read after a cold start. A full-variable dump is diagnostic evidence and a recovery reference for the same board. Loading full variable stores can overwrite unrelated settings. For this workflow, restore the single byte through the known variable instance.
+
+## The machine no longer completes POST
+
+1. Rule out a display-path problem. Record whether setup or the boot menu can still be reached, and use the known working console configuration. If appropriate, remove the newly added adapter with power disconnected and retry the previously working hardware population.
+2. If rebooting still fails, turn the system off and unplug its power cord. Locate the two CLR_CMOS pins using the physical board markings and manual. Short those pins for a few seconds as specified, remove the short, then reconnect power and attempt POST. The jumper can reset storage and boot configuration. Recover the needed settings before starting the normal OS. [Gigabyte CLR_CMOS instructions](https://download.gigabyte.com/FileList/Manual/mb_manual_x299-ud4-pro_1001_e.pdf#page=22)
+3. If the Shell becomes available, export and compare SocketIioConfig again. An immediate successful POST establishes console access. A return to 0xFF in a fresh export and again after a subsequent cold start establishes persistent recovery of this byte. If the live value stays at 0x00, use the verified one-byte rollback while the Shell remains available.
+
+### What the F10d NvramPei analysis shows
+
+In F10d, NvramPei at RVA 0x11c8 calls a test of the RTC power status flag (bit 2, RTC_PWR_STS) from PCI configuration at 00:1f.2 offset 0xa4, with the relevant instruction at 0x16de. The reset indication is one input to early variable-store selection. At 0x6a0–0x6e4 the affected branch can look up StdDefaults in NVAR through 0xe39 or obtain the defaults store through 0x400. When that succeeds and the reset indication is present, it selects state 2 and skips adding the ordinary live store on this PEI branch. The early variable reader can then supply the defaults before IOU training. The available F10d defaults all had 0xFF at 0x34. [Gigabyte F10d image](https://download.gigabyte.com/FileList/BIOS/mb_bios_x299-ud4-pro_8a0cag0e_f10d.zip) · [Intel RTC/PMC register reference](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/c620-series-chipset-datasheet.pdf#page=155)
+
+This gives F10d a plausible early recovery path when the reset condition and defaults lookup both succeed. It does not show that clearing CMOS reliably invokes that branch on this board, that it rewrites the hidden variable in SPI, or that the F7-reported firmware follows the same code. CLR_CMOS recovery of this particular byte was not tested after deliberately inducing a POST failure.
+
+## DualBIOS and board-level service
+
+Gigabyte specifies two 128-Mbit (16 MiB) flash devices with the board designations M_BIOS and B_BIOS. The active physical chip during the experiment was not identified. DualBIOS can provide a recovery path for certain firmware failures. Automatic fallback after a valid but unsuitable IIO setting, and the versions or contents retained by the two chips, remain unverified. The change in the reported version from F10d to F7 does not establish a DualBIOS failover. [Gigabyte board specifications](https://www.gigabyte.com/Motherboard/X299-UD4-Pro-rev-10/sp) · [Board diagram, page 4](https://download.gigabyte.com/FileList/Manual/mb_manual_x299-ud4-pro_1001_e.pdf#page=4) · [Gigabyte DualBIOS overview](https://www.gigabyte.com/FileUpload/Global/KeyFeature/792/index.html)
+
+If the jumper does not restore POST, use a board repair service that can safely read both physical SPI devices. Identify each actual package marking, pinout and voltage from its data sheet before attaching a programmer. Chip capacity alone does not determine whether it uses 1.8 V or 3.3 V. A compatible SPI programmer with the correct socket or a properly isolated in-circuit setup is necessary. A useful pre-trial service record is two independent reads of each device with matching 16 MiB lengths, byte comparisons and SHA-256 hashes. Keep those files private. Restore a device from its own verified board-specific backup, with post-write readback verification. A vendor update image and a variable-only backup are different artifacts from a complete board-specific backup. [Example programmer documentation and device list](https://www.dediprog.com/product/SF600Plus-G2) · [SPI NOR voltage ranges](https://www.macronix.com/en-us/products/NOR-Flash/Serial-NOR-Flash)
+
+The exact installed SPI part numbers, voltages, and an external recovery attempt were outside the physical trial. No firmware image, SPI dump, or full variable export is distributed here.

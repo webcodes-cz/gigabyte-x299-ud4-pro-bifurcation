@@ -1,0 +1,123 @@
+-+-[0000:00]-+-00.0  Intel Corporation Sky Lake-E DMI3 Registers
+ |           +-04.0  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.1  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.2  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.3  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.4  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.5  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.6  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-04.7  Intel Corporation Sky Lake-E CBDMA Registers
+ |           +-05.0  Intel Corporation Sky Lake-E MM/Vt-d Configuration Registers
+ |           +-05.2  Intel Corporation Sky Lake-E RAS
+ |           +-05.4  Intel Corporation Sky Lake-E IOAPIC
+ |           +-08.0  Intel Corporation Sky Lake-E Ubox Registers
+ |           +-08.1  Intel Corporation Sky Lake-E Ubox Registers
+ |           +-08.2  Intel Corporation Sky Lake-E Ubox Registers
+ |           +-14.0  Intel Corporation 200 Series/Z370 Chipset Family USB 3.0 xHCI Controller
+ |           +-16.0  Intel Corporation 200 Series PCH CSME HECI #1
+ |           +-17.0  Intel Corporation 200 Series PCH SATA controller [AHCI mode]
+ |           +-1b.0-[01]----00.0  Sandisk Corp WD Black SN850X NVMe SSD
+ |           +-1c.0-[02]--
+ |           +-1c.4-[03]----00.0  ASMedia Technology Inc. ASM2142/ASM3142 USB 3.1 Host Controller
+ |           +-1d.0-[04]----00.0  Sandisk Corp WD Black SN850X NVMe SSD
+ |           +-1f.0  Intel Corporation X299 Chipset LPC/eSPI Controller
+ |           +-1f.2  Intel Corporation 200 Series/Z370 Chipset Family Power Management Controller
+ |           +-1f.3  Intel Corporation 200 Series PCH HD Audio
+ |           +-1f.4  Intel Corporation 200 Series/Z370 Chipset Family SMBus Controller
+ |           \-1f.6  Intel Corporation Ethernet Connection (2) I219-V
+ +-[0000:16]-+-05.0  Intel Corporation Sky Lake-E VT-d
+ |           +-05.2  Intel Corporation Sky Lake-E RAS Configuration Registers
+ |           +-05.4  Intel Corporation Sky Lake-E IOxAPIC Configuration Registers
+ |           +-08.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.2  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.3  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.4  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.5  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.6  Intel Corporation Sky Lake-E CHA Registers
+ |           +-08.7  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.2  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.3  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.4  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.5  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.6  Intel Corporation Sky Lake-E CHA Registers
+ |           +-09.7  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0a.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0a.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.2  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.3  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.4  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.5  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.6  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0e.7  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.2  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.3  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.4  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.5  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.6  Intel Corporation Sky Lake-E CHA Registers
+ |           +-0f.7  Intel Corporation Sky Lake-E CHA Registers
+ |           +-10.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-10.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-1d.0  Intel Corporation Sky Lake-E CHA Registers
+ |           +-1d.1  Intel Corporation Sky Lake-E CHA Registers
+ |           +-1d.2  Intel Corporation Sky Lake-E CHA Registers
+ |           +-1d.3  Intel Corporation Sky Lake-E CHA Registers
+ |           +-1e.0  Intel Corporation Sky Lake-E PCU Registers
+ |           +-1e.1  Intel Corporation Sky Lake-E PCU Registers
+ |           +-1e.2  Intel Corporation Sky Lake-E PCU Registers
+ |           +-1e.3  Intel Corporation Sky Lake-E PCU Registers
+ |           +-1e.4  Intel Corporation Sky Lake-E PCU Registers
+ |           +-1e.5  Intel Corporation Sky Lake-E PCU Registers
+ |           \-1e.6  Intel Corporation Sky Lake-E PCU Registers
+ +-[0000:64]-+-00.0-[65]--+-00.0  NVIDIA Corporation AD102 [GeForce RTX 4090]
+ |           |            \-00.1  NVIDIA Corporation AD102 High Definition Audio Controller
+ |           +-05.0  Intel Corporation Sky Lake-E VT-d
+ |           +-05.2  Intel Corporation Sky Lake-E RAS Configuration Registers
+ |           +-05.4  Intel Corporation Sky Lake-E IOxAPIC Configuration Registers
+ |           +-08.0  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-09.0  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.0  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.1  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.2  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.3  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.4  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0a.5  Intel Corporation Sky Lake-E LM Channel 1
+ |           +-0a.6  Intel Corporation Sky Lake-E LMS Channel 1
+ |           +-0a.7  Intel Corporation Sky Lake-E LMDP Channel 1
+ |           +-0b.0  Intel Corporation Sky Lake-E DECS Channel 2
+ |           +-0b.1  Intel Corporation Sky Lake-E LM Channel 2
+ |           +-0b.2  Intel Corporation Sky Lake-E LMS Channel 2
+ |           +-0b.3  Intel Corporation Sky Lake-E LMDP Channel 2
+ |           +-0c.0  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0c.1  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0c.2  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0c.3  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0c.4  Intel Corporation Sky Lake-E Integrated Memory Controller
+ |           +-0c.5  Intel Corporation Sky Lake-E LM Channel 1
+ |           +-0c.6  Intel Corporation Sky Lake-E LMS Channel 1
+ |           +-0c.7  Intel Corporation Sky Lake-E LMDP Channel 1
+ |           +-0d.0  Intel Corporation Sky Lake-E DECS Channel 2
+ |           +-0d.1  Intel Corporation Sky Lake-E LM Channel 2
+ |           +-0d.2  Intel Corporation Sky Lake-E LMS Channel 2
+ |           \-0d.3  Intel Corporation Sky Lake-E LMDP Channel 2
+ \-[0000:b2]-+-03.0-[b3]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983
+             +-05.0  Intel Corporation Sky Lake-E VT-d
+             +-05.2  Intel Corporation Sky Lake-E RAS Configuration Registers
+             +-05.4  Intel Corporation Sky Lake-E IOxAPIC Configuration Registers
+             +-12.0  Intel Corporation Sky Lake-E M3KTI Registers
+             +-12.1  Intel Corporation Sky Lake-E M3KTI Registers
+             +-12.2  Intel Corporation Sky Lake-E M3KTI Registers
+             +-15.0  Intel Corporation Sky Lake-E M2PCI Registers
+             +-15.1  Intel Corporation Sky Lake-E DDRIO Registers
+             +-16.0  Intel Corporation Sky Lake-E M2PCI Registers
+             +-16.1  Intel Corporation Sky Lake-E DDRIO Registers
+             +-16.4  Intel Corporation Sky Lake-E M2PCI Registers
+             +-16.5  Intel Corporation Sky Lake-E DDRIO Registers
+             +-17.0  Intel Corporation Sky Lake-E M2PCI Registers
+             \-17.1  Intel Corporation Sky Lake-E DDRIO Registers

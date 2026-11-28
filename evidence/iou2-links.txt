@@ -1,0 +1,55 @@
+== before ==
+0000:b2:03.0 PCI bridge: Intel Corporation Sky Lake-E PCI Express Root Port D (rev 07) (prog-if 00 [Normal decode])
+		LnkCap:	Port #12, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <16us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr-
+		RootSta: CERcvd- MultCERcvd- UERcvd- MultUERcvd-
+0000:b3:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983 (prog-if 02 [NVM Express])
+		LnkCap:	Port #0, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <64us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr+
+
+== after ==
+0000:b2:00.0 PCI bridge: Intel Corporation Sky Lake-E PCI Express Root Port A (rev 07) (prog-if 00 [Normal decode])
+		LnkCap:	Port #9, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <16us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr-
+		RootSta: CERcvd- MultCERcvd- UERcvd- MultUERcvd-
+0000:b2:01.0 PCI bridge: Intel Corporation Sky Lake-E PCI Express Root Port B (rev 07) (prog-if 00 [Normal decode])
+		LnkCap:	Port #10, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <16us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr-
+		RootSta: CERcvd- MultCERcvd- UERcvd- MultUERcvd-
+0000:b2:03.0 PCI bridge: Intel Corporation Sky Lake-E PCI Express Root Port D (rev 07) (prog-if 00 [Normal decode])
+		LnkCap:	Port #12, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <16us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr-
+		RootSta: CERcvd- MultCERcvd- UERcvd- MultUERcvd-
+0000:b3:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983 (prog-if 02 [NVM Express])
+		LnkCap:	Port #0, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <64us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr+
+0000:b4:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983 (prog-if 02 [NVM Express])
+		LnkCap:	Port #0, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <64us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr+
+0000:b5:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983 (prog-if 02 [NVM Express])
+		LnkCap:	Port #0, Speed 8GT/s, Width x4, ASPM L1, Exit Latency L1 <64us
+		LnkSta:	Speed 8GT/s, Width x4
+		LnkCtl2: Target Link Speed: 8GT/s, EnterCompliance- SpeedDis-
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr+

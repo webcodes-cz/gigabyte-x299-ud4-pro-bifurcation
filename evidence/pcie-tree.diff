@@ -1,0 +1,13 @@
+--- pcie-tree-before.txt
++++ pcie-tree-after.txt
+@@ -106,7 +106,9 @@
+  |           +-0d.1  Intel Corporation Sky Lake-E LM Channel 2
+  |           +-0d.2  Intel Corporation Sky Lake-E LMS Channel 2
+  |           \-0d.3  Intel Corporation Sky Lake-E LMDP Channel 2
+- \-[0000:b2]-+-03.0-[b3]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983
++ \-[0000:b2]-+-00.0-[b3]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983
++             +-01.0-[b4]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983
++             +-03.0-[b5]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983
+              +-05.0  Intel Corporation Sky Lake-E VT-d
+              +-05.2  Intel Corporation Sky Lake-E RAS Configuration Registers
+              +-05.4  Intel Corporation Sky Lake-E IOxAPIC Configuration Registers

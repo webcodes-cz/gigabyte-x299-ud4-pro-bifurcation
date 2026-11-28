@@ -1,0 +1,9 @@
+snapshot	drive_alias	model	namespace_bytes	controller	namespace	root_port	root_bdf	endpoint_bdf	root_gt_s	root_width	endpoint_gt_s	endpoint_width	endpoint_max_gt_s	endpoint_max_width
+before	WD-A	WD_BLACK SN850X HS 2000GB	2000398934016	nvme0	nvme0n1	PCH-RP17	0000:00:1b.0	0000:01:00.0	8.0	4	8.0	4	16.0	4
+before	WD-B	WD_BLACK SN850X HS 2000GB	2000398934016	nvme1	nvme1n1	PCH-RP9	0000:00:1d.0	0000:04:00.0	8.0	4	8.0	4	16.0	4
+before	SAMSUNG-A	Samsung SSD 970 EVO Plus 1TB	1000204886016	nvme2	nvme2n1	BR3D	0000:b2:03.0	0000:b3:00.0	8.0	4	8.0	4	8.0	4
+after	WD-A	WD_BLACK SN850X HS 2000GB	2000398934016	nvme1	nvme1n1	PCH-RP17	0000:00:1b.0	0000:01:00.0	8.0	4	8.0	4	16.0	4
+after	WD-B	WD_BLACK SN850X HS 2000GB	2000398934016	nvme0	nvme0n1	PCH-RP9	0000:00:1d.0	0000:04:00.0	8.0	4	8.0	4	16.0	4
+after	SAMSUNG-B	Samsung SSD 970 EVO Plus 2TB	2000398934016	nvme2	nvme2n1	BR3A	0000:b2:00.0	0000:b3:00.0	8.0	4	8.0	4	8.0	4
+after	SAMSUNG-C	Samsung SSD 970 EVO Plus 2TB	2000398934016	nvme3	nvme3n1	BR3B	0000:b2:01.0	0000:b4:00.0	8.0	4	8.0	4	8.0	4
+after	SAMSUNG-A	Samsung SSD 970 EVO Plus 1TB	1000204886016	nvme4	nvme4n1	BR3D	0000:b2:03.0	0000:b5:00.0	8.0	4	8.0	4	8.0	4
